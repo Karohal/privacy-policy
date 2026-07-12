@@ -1,6 +1,6 @@
 # Politique de confidentialité — Raid at Town
 
-*Dernière mise à jour : 11 juillet 2026*
+*Dernière mise à jour : 12 juillet 2026*
 
 Raid at Town est un jeu édité par Stéphane Desaules. Cette page explique
 quelles données le jeu utilise et ce qu'il en fait.
@@ -23,12 +23,11 @@ https://www.apple.com/fr/legal/privacy/
 
 ## Publicités
 
-Le jeu affiche des publicités fournies par Google AdMob. Ce service
-peut utiliser l'identifiant publicitaire de votre appareil pour
-personnaliser les annonces, uniquement si vous l'y autorisez lorsque
-iOS vous le demande (fenêtre « Autoriser l'app à suivre vos
-activités ? »). Si vous refusez, des publicités non personnalisées
-sont affichées. Politique de Google : https://policies.google.com/privacy
+Le jeu affiche des publicités fournies par Google AdMob. L'app ne
+demande pas l'autorisation de vous suivre : seules des publicités
+non personnalisées sont affichées, sans utilisation de l'identifiant
+publicitaire de votre appareil.
+Politique de Google : https://policies.google.com/privacy
 
 ## Enfants
 
